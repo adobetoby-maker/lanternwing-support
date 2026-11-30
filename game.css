@@ -1,0 +1,39 @@
+.game-header {
+  display: grid;
+  grid-template-columns: clamp(3.5rem, 16vw, 6rem) minmax(0, 1fr);
+  gap: clamp(.85rem, 4vw, 1.5rem);
+  align-items: center;
+  margin: clamp(1.8rem, 7vw, 3rem) 0 1.5rem;
+}
+.game-header img {
+  width: 100%;
+  height: auto;
+  border-radius: 22%;
+}
+.game-header h1 {
+  margin: 0 0 .5rem;
+  font-size: clamp(1.75rem, 6vw, 3.1rem);
+}
+.game-header p {
+  margin: 0;
+}
+.hero-shot, .game-gallery figure {
+  margin: 0;
+}
+.hero-shot img, .game-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .8rem;
+}
+.game-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+figcaption {
+  color: #c7d5dc;
+  font-size: .9rem;
+  margin-top: .35rem;
+}
